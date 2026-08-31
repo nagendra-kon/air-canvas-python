@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+air_canvas_*.png
+venv/
+.DS_Store
